@@ -1,0 +1,9 @@
+digest: 3ca5ba30
+name: dataset
+profile: '{"features_shape": [106, 13], "features_size": 1378, "features_nbytes":
+  5512}'
+schema: '{"mlflow_tensorspec": {"features": "[{\"type\": \"tensor\", \"tensor-spec\":
+  {\"dtype\": \"float32\", \"shape\": [-1, 13]}}]", "targets": null}}'
+source: '{"tags": {"mlflow.user": "dhruvgorasiya", "mlflow.source.name": "/Users/dhruvgorasiya/anaconda3/envs/env_pytorch/lib/python3.12/site-packages/pyspark/python/lib/pyspark.zip/pyspark/daemon.py",
+  "mlflow.source.type": "LOCAL"}}'
+source_type: code

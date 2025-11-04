@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/dhruvgorasiya/Documents/Northeastern%20University%20Academic%20Docs/Fall%202025/Labs/MLOps/Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/mlruns/0/5b74c9ce8d36498da004927baed69a9a/artifacts
+end_time: 1762220195142
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 5b74c9ce8d36498da004927baed69a9a
+run_name: dashing-smelt-710
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762220183990
+status: 3
+tags: []
+user_id: dhruvgorasiya

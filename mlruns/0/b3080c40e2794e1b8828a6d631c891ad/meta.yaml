@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/dhruvgorasiya/Documents/Northeastern%20University%20Academic%20Docs/Fall%202025/Labs/MLOps/Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/mlruns/0/b3080c40e2794e1b8828a6d631c891ad/artifacts
+end_time: 1762221989913
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: b3080c40e2794e1b8828a6d631c891ad
+run_name: dashing-stork-685
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762221977528
+status: 3
+tags: []
+user_id: dhruvgorasiya

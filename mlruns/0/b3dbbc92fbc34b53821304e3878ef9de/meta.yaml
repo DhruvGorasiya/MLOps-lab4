@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/dhruvgorasiya/Documents/Northeastern%20University%20Academic%20Docs/Fall%202025/Labs/MLOps/Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/mlruns/0/b3dbbc92fbc34b53821304e3878ef9de/artifacts
+end_time: 1762220182368
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: b3dbbc92fbc34b53821304e3878ef9de
+run_name: classy-vole-406
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762220171120
+status: 3
+tags: []
+user_id: dhruvgorasiya

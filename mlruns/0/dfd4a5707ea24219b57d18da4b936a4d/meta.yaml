@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/dhruvgorasiya/Documents/Northeastern%20University%20Academic%20Docs/Fall%202025/Labs/MLOps/Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/mlruns/0/dfd4a5707ea24219b57d18da4b936a4d/artifacts
+end_time: 1762222053791
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: dfd4a5707ea24219b57d18da4b936a4d
+run_name: redolent-finch-908
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762222043603
+status: 3
+tags: []
+user_id: dhruvgorasiya

@@ -1,0 +1,10 @@
+artifact_location: file:///Users/dhruvgorasiya/Documents/Northeastern%20University%20Academic%20Docs/Fall%202025/Labs/MLOps/Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/mlruns/0/models/m-16e41e13a0104cdaac1b151a712357e8/artifacts
+creation_timestamp: 1762222009330
+experiment_id: '0'
+last_updated_timestamp: 1762222014051
+model_id: m-16e41e13a0104cdaac1b151a712357e8
+model_type: null
+name: model
+source_run_id: d3b09b69616c4aefab07b49f8746080c
+status: 2
+status_message: null

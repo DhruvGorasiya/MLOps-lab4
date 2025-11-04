@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/dhruvgorasiya/Documents/Northeastern%20University%20Academic%20Docs/Fall%202025/Labs/MLOps/Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/mlruns/0/e12627a25f8b491f98376869273a12fd/artifacts
+end_time: 1762220146170
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e12627a25f8b491f98376869273a12fd
+run_name: gaudy-penguin-444
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762220131134
+status: 3
+tags: []
+user_id: dhruvgorasiya

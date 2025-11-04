@@ -1,0 +1,15 @@
+creation_timestamp: 1762221757950
+current_stage: Production
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1762221773028
+model_id: m-7180d9b6c547468597b0c5adcde40d3f
+name: wine_quality
+run_id: 39c46871b1a947ccaf0d4c27370bf963
+run_link: null
+source: models:/m-7180d9b6c547468597b0c5adcde40d3f
+status: READY
+status_message: null
+storage_location: file:///Users/dhruvgorasiya/Documents/Northeastern%20University%20Academic%20Docs/Fall%202025/Labs/MLOps/Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/mlruns/0/models/m-7180d9b6c547468597b0c5adcde40d3f/artifacts
+user_id: null
+version: 4

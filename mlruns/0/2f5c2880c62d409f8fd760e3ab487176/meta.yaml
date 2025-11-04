@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/dhruvgorasiya/Documents/Northeastern%20University%20Academic%20Docs/Fall%202025/Labs/MLOps/Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/mlruns/0/2f5c2880c62d409f8fd760e3ab487176/artifacts
+end_time: 1762220225018
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2f5c2880c62d409f8fd760e3ab487176
+run_name: carefree-ant-519
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762220213412
+status: 3
+tags: []
+user_id: dhruvgorasiya
